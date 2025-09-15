@@ -1,0 +1,9 @@
+@if (post) {
+  <div class="card h-100">
+    <div class="card-body d-flex flex-column">
+      <h5 class="card-title">{{ post.title }}</h5>
+      <p class="card-text flex-grow-1">{{ post.body }}</p>
+      <small class="text-muted">User ID: {{ post.userId }}</small>
+    </div>
+  </div>
+}

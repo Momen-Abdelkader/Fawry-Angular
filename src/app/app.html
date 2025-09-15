@@ -1,0 +1,5 @@
+<main class="container mt-4">
+  <app-header (search)="onSearch($event)"></app-header>
+
+  <app-posts-container [posts]="filteredPosts"></app-posts-container>
+</main>

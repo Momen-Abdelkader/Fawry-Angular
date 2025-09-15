@@ -1,0 +1,11 @@
+<header class="d-flex align-items-center gap-2 p-3 mb-4 bg-light border rounded">
+  <app-search 
+    class="flex-grow-1"
+    (keyup.enter)="triggerSearch()">
+  </app-search>
+
+  <div (click)="triggerSearch()">
+    <app-button></app-button> 
+  </div>
+
+</header>

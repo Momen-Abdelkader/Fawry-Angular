@@ -1,0 +1,7 @@
+<div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+  @for (post of posts; track post.id) {
+    <div class="col">
+      <app-post [post]="post"></app-post>
+    </div>
+  }
+</div>
