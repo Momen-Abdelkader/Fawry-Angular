@@ -1,14 +1,14 @@
 import { Component, Input } from '@angular/core';
-import { PostComponent } from '../post/post';
+import { PostComponent } from '../post/post.component';
 import { CommonModule } from '@angular/common';
-import { Post } from '../../services/posts-service';
+import { Post } from '../../models/post';
 
 @Component({
   selector: 'app-posts-container',
   standalone: true,
   imports: [PostComponent, CommonModule],
-  templateUrl: './posts-container.html',
-  styleUrl: './posts-container.css'
+  templateUrl: './posts-container.component.html',
+  styleUrl: './posts-container.component.css'
 })
 export class PostsContainerComponent {
   @Input() posts: Post[] = [];

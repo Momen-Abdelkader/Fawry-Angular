@@ -5,8 +5,8 @@ import { FormsModule } from '@angular/forms';
   selector: 'app-search',
   standalone: true,
   imports: [FormsModule],
-  templateUrl: './search.html',
-  styleUrl: './search.css'
+  templateUrl: './search.component.html',
+  styleUrl: './search.component.css'
 })
 export class SearchComponent {
   @Output() searchTextChange = new EventEmitter<string>();

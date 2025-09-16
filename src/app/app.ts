@@ -1,13 +1,13 @@
 import { CommonModule } from '@angular/common';
 import { Component, OnInit, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
-import { HeaderComponent } from './components/header/header';
-import { PostsContainerComponent } from './components/posts-container/posts-container';
-import { Post, PostsService } from './services/posts-service';
+import { HeaderComponent } from './components/header/header.component';
+import { PostsContainerComponent } from './components/posts-container/posts-container.component';
+import { PostsService } from './services/posts-service';
+import { Post } from './models/post';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet, CommonModule, HeaderComponent, PostsContainerComponent],
+  imports: [CommonModule, HeaderComponent, PostsContainerComponent],
   standalone: true,
   templateUrl: './app.html',
   styleUrl: './app.css'
